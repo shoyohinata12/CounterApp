@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+       body{ 
+        background-color: #7373AF ;
+        height: 100vh;
+        text-align: center;
+        align-items: center;
+        margin-top: 350px;
+       }
+       .box{
+            align-items: center;
+            text-align: center;
+            margin: auto ;
+            padding: 30px;
+            background-color: white ;
+            border-radius: 30px;
+            width: 100px;
+        }
+
+        button{
+            background-color: blanchedalmond;
+            border-radius: 10px;
+            margin: auto;
+            padding: 15px;
+        }
+        p{
+            font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p id="count"> 0 </p>
+        <button onclick="add()">+</button>
+        <button onclick="minus()">-</button>
+        
+
+    </div>
+    <script>
+        var count= 0
+        var output= document.getElementById('count')
+        
+        function add() {
+            count=count+1 
+            output.innerHTML=count
+
+        }
+        
+        function minus() {
+            if (count >0) {
+                 count=count-1
+            output.innerHTML=count
+            }
+            else{
+                alert("You can not go past zero!")
+            }
+           
+        }
+        
+    
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
